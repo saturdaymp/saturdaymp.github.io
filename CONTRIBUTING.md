@@ -46,8 +46,8 @@ See the [README](README.md) for the project layout and how the Bootstrap gem int
 
 1. Push your branch to your fork and open a pull request against `main`.
 2. Describe what changed and why.  Screenshots help a lot for visual changes.
-3. Automated checks run on the pull request, and a review may leave some comments.  Push follow-up commits to the same branch to address them.
-4. Once it's approved and the checks pass, we'll merge it.  Merging to `main` deploys the site automatically.
+3. A review may leave some comments.  Push follow-up commits to the same branch to address them.
+4. Once it's approved, we'll merge it.  Merging to `main` deploys the site automatically.
 
 ## Questions
 
