@@ -138,6 +138,7 @@ You can test the fetch script locally:
 ```bash
 YOUTUBE_API_KEY=your_key ./scripts/fetch-youtube-videos.sh
 ```
+
 ## Dependency Updates
 
 Dependabot is configured in `.github/dependabot.yml` to check for updates every Monday morning (Edmonton time) for:
