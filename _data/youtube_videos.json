@@ -1,12 +1,30 @@
 [
   {
+    "id": "wcojBSWhUqE",
+    "title": "Writing with a mouse is hard",
+    "description": "Writing a comment in 7 Billion Humans with a mouse reminds us how hard it is to write with a mouse.  My signature never looks correct when I use a mouse.\n\nShort from: https://youtube.com/live/YuR5LMcEpp4",
+    "publishedAt": "2026-11-25T11:00:27Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/wcojBSWhUqE.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/wcojBSWhUqE/mqdefault.jpg",
+    "viewCount": 1012
+  },
+  {
+    "id": "YuR5LMcEpp4",
+    "title": "7 Billion Humans - Part 13 (SaturdayMP Show 125)",
+    "description": "This time we only solved one problem: Important Email Organization.  Just the base problem, which we struggled with.  Didn't even attempt the speed or size challenge.\n\nWe even had a third person, Omar's baby, but he was of no help.  Just made the occasional cute baby noises then fell asleep at the end of the video.\n\nHave any suggestions to improve our solution?  Let us know in the comments.  Just don't post the answer, just tips and nudges to point us in the right direction.\n\n00:00 – Intro, banter & special co-host\n02:40 – Starting Level 42: Welcome to my email inbox\n06:50 – Designing the sorting & shredder comparison logic\n16:40 – First test runs & fixing the comparison calculation\n25:20 – The bottom cube explosion & avoiding the label cubes\n36:00 – Brainstorming movement patterns (zigzag vs. resetting to column 5)\n49:50 – Debugging race conditions & cubes getting stolen\n01:08:15 – Refactoring the logic: integer division approach\n01:21:05 – First successful solution (slow & large)\n01:25:05 – Optimizing code speed & trimming unnecessary steps\n01:29:00 – Faster run completed & wrap-up\n\nP.S. - Thumbnail created with YouTube AI.  Not too bad, but it struggled to find a good screenshot.  This was the best after a couple tries.\n\nPart 12:\nhttps://youtube.com/live/CPsmLh57HmY\n\n7 Billion Humans:\nhttps://tomorrowcorporation.com/7billionhumans\n\n7 Billion Humans Playlist:\nhttps://www.youtube.com/playlist?list=PLI0ut1WsT25E\n\nOmar:\nhttps://www.ashour.ca/\n\nSaturdayMP:\nhttps://saturdaymp.com/\n\nHave a question you want answered in a future video? A challenging or\ninteresting problem you want to see solved? Constructive feedback? Then\ncomment, DM, or send an email to ask@saturdaymp.com.\n\nFound this video useful? Then help others find it by liking, subscribing, sharing, and/or sponsoring:\n\nhttps://github.com/sponsors/saturdaymp\n\nThanks for watching!\n\nRecorded: 2026-11-24",
+    "publishedAt": "2026-11-24T05:30:21Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/YuR5LMcEpp4.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/YuR5LMcEpp4/mqdefault.jpg",
+    "viewCount": 26
+  },
+  {
     "id": "0XWP23aGqy0",
     "title": "Solving Seek and Destroy 3 in 7 Billion Humans (Clip)",
     "description": "In this clip we solve the Seek and Destroy 3 level in 7 Billion Humans.  Just the base level, we don't get to the size or speed challenges.  Took us a while to figure out how to sort the row after we got the smallest number for each row.\n\nClip from: https://youtube.com/live/CPsmLh57HmY\n\nP.S. - Once again the YouTube AI gave me an unshaven look along with a hairy/dirty arm for the thumbnail.  I might have to correct it next time unless that becomes my look from now on.",
     "publishedAt": "2026-11-21T06:00:32Z",
     "thumbnail": "/assets/images/youtube-thumbnails/0XWP23aGqy0.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/0XWP23aGqy0/mqdefault.jpg",
-    "viewCount": 33
+    "viewCount": 35
   },
   {
     "id": "SpbPImJKG68",
@@ -15,7 +33,7 @@
     "publishedAt": "2026-11-19T11:00:28Z",
     "thumbnail": "/assets/images/youtube-thumbnails/SpbPImJKG68.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/SpbPImJKG68/mqdefault.jpg",
-    "viewCount": 49
+    "viewCount": 50
   },
   {
     "id": "wXNa9QIVEvQ",
@@ -29,11 +47,11 @@
   {
     "id": "CPsmLh57HmY",
     "title": "7 Billion Humans - Part 12 (SaturdayMP Show 124)",
-    "description": "If all goes well, Omar and I, Chris, will solve the following 7 Billion Human levels:\n\n- Seek and Destroy 3\n- Printing Etiquette 1\n- Printing Etiquette 2\n- Image Decrypter\n\nDo we actually solve all 4 levels or get stuck like we did last time?  Only time will tell.\n\nWell, time did tell and we solved the following:\n\n- 03:04 - Seek and Destroy  (base only)\n- 35:31 - Printing Etiquette 1 (base only)\n- 1:01:59 - Printing Etiquette 2 (base only)\n- 1:06:46 - Image Decryptor (base, speed, and size challenges)\n\nOmar convinced me to NOT try and solve all the speed and size challenges before moving to the next level.  What do you think?  Do you like us solving just the base challenge or waiting until we have solved the speed and size challenge before moving on to the next level?\n\nP.S. Thumbnail created with YouTube AI.  I asked it to \"spice up\" the thumbnail a bit, and it came up with this very green image.\n\nPart 11:\nhttps://youtube.com/live/tJJBx_PxfoY\n\n7 Billion Humans:\nhttps://tomorrowcorporation.com/7billionhumans\n\n7 Billion Humans Playlist:\nhttps://www.youtube.com/playlist?list=PLI0ut1WsT25E\n\nOmar:\nhttps://www.ashour.ca/\n\nSaturdayMP:\nhttps://saturdaymp.com/\n\nHave a question you want answered in a future video? A challenging or\ninteresting problem you want to see solved? Constructive feedback? Then\ncomment, DM, or send an email to ask@saturdaymp.com.\n\nFound this video useful? Then help others find it by liking, subscribing, sharing, and/or sponsoring:\n\nhttps://github.com/sponsors/saturdaymp\n\nThanks for watching!\n\nRecorded: 2026-11-16",
+    "description": "If all goes well, Omar and I, Chris, will solve the following 7 Billion Human levels:\n\n- Seek and Destroy 3\n- Printing Etiquette 1\n- Printing Etiquette 2\n- Image Decrypter\n\nDo we actually solve all 4 levels or get stuck like we did last time?  Only time will tell.\n\nWell, time did tell and we solved the following:\n\n- 03:04 - Seek and Destroy  (base only)\n- 35:31 - Printing Etiquette 1 (base only)\n- 1:01:59 - Printing Etiquette 2 (base only)\n- 1:06:46 - Image Decryptor (base, speed, and size challenges)\n\nOmar convinced me to NOT try and solve all the speed and size challenges before moving to the next level.  What do you think?  Do you like us solving just the base challenge or waiting until we have solved the speed and size challenge before moving on to the next level?\n\nP.S. Thumbnail created with YouTube AI.  I asked it to \"spice up\" the thumbnail a bit, and it came up with this very green image.\n\nPart 10:\nhttps://youtube.com/live/YuR5LMcEpp4\n\nPart 11:\nhttps://youtube.com/live/tJJBx_PxfoY\n\n7 Billion Humans:\nhttps://tomorrowcorporation.com/7billionhumans\n\n7 Billion Humans Playlist:\nhttps://www.youtube.com/playlist?list=PLI0ut1WsT25E\n\nOmar:\nhttps://www.ashour.ca/\n\nSaturdayMP:\nhttps://saturdaymp.com/\n\nHave a question you want answered in a future video? A challenging or\ninteresting problem you want to see solved? Constructive feedback? Then\ncomment, DM, or send an email to ask@saturdaymp.com.\n\nFound this video useful? Then help others find it by liking, subscribing, sharing, and/or sponsoring:\n\nhttps://github.com/sponsors/saturdaymp\n\nThanks for watching!\n\nRecorded: 2026-11-16",
     "publishedAt": "2026-11-17T05:37:25Z",
     "thumbnail": "/assets/images/youtube-thumbnails/CPsmLh57HmY.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/CPsmLh57HmY/mqdefault.jpg",
-    "viewCount": 60
+    "viewCount": 61
   },
   {
     "id": "0ivuwUEkt74",
@@ -42,7 +60,7 @@
     "publishedAt": "2026-11-12T06:00:31Z",
     "thumbnail": "/assets/images/youtube-thumbnails/0ivuwUEkt74.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/0ivuwUEkt74/mqdefault.jpg",
-    "viewCount": 29
+    "viewCount": 34
   },
   {
     "id": "wqirGHB86iI",
@@ -51,7 +69,7 @@
     "publishedAt": "2026-11-11T06:00:29Z",
     "thumbnail": "/assets/images/youtube-thumbnails/wqirGHB86iI.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/wqirGHB86iI/mqdefault.jpg",
-    "viewCount": 29
+    "viewCount": 30
   },
   {
     "id": "tJJBx_PxfoY",
@@ -276,7 +294,7 @@
     "publishedAt": "2026-07-28T14:27:06Z",
     "thumbnail": "/assets/images/youtube-thumbnails/FPMmJGaIFm4.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/FPMmJGaIFm4/mqdefault.jpg",
-    "viewCount": 21
+    "viewCount": 22
   },
   {
     "id": "VSwCr3GTlLk",
@@ -294,7 +312,7 @@
     "publishedAt": "2026-07-07T07:03:49Z",
     "thumbnail": "/assets/images/youtube-thumbnails/OVzqKNAsjgQ.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/OVzqKNAsjgQ/mqdefault.jpg",
-    "viewCount": 15
+    "viewCount": 16
   },
   {
     "id": "pn54cEn30qs",
@@ -303,7 +321,7 @@
     "publishedAt": "2026-06-30T05:57:16Z",
     "thumbnail": "/assets/images/youtube-thumbnails/pn54cEn30qs.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/pn54cEn30qs/mqdefault.jpg",
-    "viewCount": 19
+    "viewCount": 20
   },
   {
     "id": "ZbICRF3bQbA",
@@ -339,7 +357,7 @@
     "publishedAt": "2026-06-02T07:45:47Z",
     "thumbnail": "/assets/images/youtube-thumbnails/Xm0E2Ut70j0.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/Xm0E2Ut70j0/mqdefault.jpg",
-    "viewCount": 20
+    "viewCount": 22
   },
   {
     "id": "wMCDeNvKe_M",
@@ -654,7 +672,7 @@
     "publishedAt": "2025-02-19T07:00:01Z",
     "thumbnail": "/assets/images/youtube-thumbnails/3dNMOff-Gp0.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/3dNMOff-Gp0/mqdefault.jpg",
-    "viewCount": 201
+    "viewCount": 202
   },
   {
     "id": "CzHv3uY2KiU",
@@ -798,7 +816,7 @@
     "publishedAt": "2024-09-25T06:00:11Z",
     "thumbnail": "/assets/images/youtube-thumbnails/K78TJuSNm4Y.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/K78TJuSNm4Y/mqdefault.jpg",
-    "viewCount": 312
+    "viewCount": 313
   },
   {
     "id": "q_M-Gkcw9e0",
@@ -933,7 +951,7 @@
     "publishedAt": "2024-03-06T07:00:02Z",
     "thumbnail": "/assets/images/youtube-thumbnails/a7crfoMEhos.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/a7crfoMEhos/mqdefault.jpg",
-    "viewCount": 385
+    "viewCount": 384
   },
   {
     "id": "DeLc_yS-QAU",
@@ -1095,7 +1113,7 @@
     "publishedAt": "2023-11-01T21:27:23Z",
     "thumbnail": "/assets/images/youtube-thumbnails/mSG0Fj-qwyY.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/mSG0Fj-qwyY/mqdefault.jpg",
-    "viewCount": 218
+    "viewCount": 219
   },
   {
     "id": "U8YmtsiNjyA",
