@@ -1,37 +1,48 @@
-// Set the header logo to scroll away.
-.body-header-logo {
-  position: absolute;
-  left: 10px;
-  top: 2px;
-  z-index: 9998 !important;
-  width: 340px;
+// Navy header bar with the logo, white links and the yellow Let's Chat button.
+.site-header {
+  background-color: $comic-navy;
 }
 
-// Navigation styling
-.navbar-nav .nav-link {
+.site-header-inner {
+  padding: 10px 40px;
+
+  @media (max-width: 767.98px) {
+    padding: 10px 20px;
+  }
+}
+
+.site-header-logo {
+  height: 50px;
+  width: auto;
+}
+
+.site-header .navbar-nav .nav-link {
   padding-left: 1rem;
   padding-right: 1rem;
-  font-weight: 600;
-  font-size: 1.05rem;
-  color: #3f3f3f;
-  transition: all 0.2s ease;
-  cursor: pointer;
+  font-weight: 700;
+  font-size: 15px;
+  color: #FFFFFF;
+  transition: color 0.2s ease;
 
-  &:hover {
-    color: #007399;
-  }
-
+  &:hover,
+  &:focus-visible,
   &.active {
-    color: #007399;
-    font-weight: 700;
+    color: $comic-sun;
   }
 }
 
-.navbar-brand {
-  font-weight: 600;
-  color: #007399;
+.site-header-cta {
+  margin: 8px 0 8px 1rem;
 
-  &:hover {
-    color: #005570;
+  .comic-btn {
+    padding: 10px 18px;
+    font-size: 15px;
+    border-color: #FFFFFF;
+    box-shadow: 4px 4px 0 $comic-sky;
+
+    &:hover,
+    &:focus-visible {
+      box-shadow: 6px 6px 0 $comic-sky;
+    }
   }
 }

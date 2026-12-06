@@ -1,5 +1,6 @@
 .body-footer-logo {
-  width: 340px;
+  width: 300px;
+  max-width: 100%;
 }
 
 .body-footer-social-media {
@@ -11,41 +12,52 @@
   display: grid;
   padding: 10px;
   margin: 0 8px 8px 0;
-  background-color: #ffcc33;
+  background-color: $comic-sun;
   border-radius: 100px;
   text-decoration: none;
+  transition: transform 0.15s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
 }
 
-.body-footer-social-media-icon svg {
-  width: 30px;
-  height: 30px;
-}
-
+// The icon files are white, so darken them for contrast on the yellow circles.
+.body-footer-social-media-icon svg,
 .body-footer-social-media-icon img {
-  width: 30px;
-  height: 30px;
+  width: 26px;
+  height: 26px;
+  filter: brightness(0);
 }
 
 .body-footer {
-  padding: 30px;
-  background-color: #666666;
+  padding: 56px 30px 28px;
+  background-color: $comic-navy-dark;
 }
 
 .body-footer-sitemap {
   font-size: 17px;
-  color: #F7F7F7;
+  color: #FFFFFF;
 }
 
 .body-footer-sitemap a {
-  color: #F7F7F7;
+  color: #FFFFFF;
 }
 
 .body-footer-contact {
   font-weight: bold;
   font-size: 20px;
-  color: #F7F7F7;
+  color: #FFFFFF;
 }
 
 .body-footer-contact a {
-  color: #F7F7F7;
+  color: #FFFFFF;
+}
+
+.body-footer-copyright {
+  margin: 28px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid #2A3E52;
+  font-size: 14px;
+  color: $comic-mist;
 }
