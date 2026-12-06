@@ -102,12 +102,17 @@ $comic-mist: #DCE6EE;
 
 .ticker {
   display: flex;
-  gap: 28px;
   width: max-content;
   white-space: nowrap;
   font-size: 30px;
   color: $comic-navy;
   animation: ticker-scroll 40s linear infinite;
+}
+
+.ticker-group {
+  display: flex;
+  gap: 28px;
+  padding-right: 28px;
 }
 
 .ticker-star {

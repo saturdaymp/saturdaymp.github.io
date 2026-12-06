@@ -2,30 +2,65 @@
 layout: default
 title: Home
 permalink: /
+description: "More Than Just Software. From applications and open source to community and consulting, we believe technology is about more than the code we write."
 ---
 
-<section class="home-jumbotron home-jumbotron-image mx-auto">
-  <img src="{{ '/assets/images/home/jumbotron.jpg' | relative_url }}" class="img-fluid mx-auto" alt="Saturday Morning Productions">
-</section>
-<section class="jumbotron home-tagline rounded-0">
-  <div class="container">
-    <h1>Ship secure high quality software faster</h1>
-    <h5>Learn how to switch your software development process from being reactive to proactive</h5>
-  </div>
-  {% include consult_button.html %}
-</section>
-<section class="home-boxes">
-  <div class="container">
-    <div class="row">
-      <div class="col-sm">
-        {% include box.html title="Best Practices" text="Coaching, guidance, and training on software development best practices." %}
-      </div>
-      <div class="col-sm">
-        {% include box.html title="DevOps" text="Automate manual process so developers can focus on coding." %}
-      </div>
-      <div class="col-sm">
-        {% include box.html title="Reviews" text="Get a 2nd opinion on your architecture and code." %}
+<section class="home-hero dots">
+  <div class="home-wrap home-hero-inner">
+    <div class="home-hero-text">
+      <h1 class="home-hero-title bang">
+        <span>More than</span>
+        <span class="home-hero-title-accent">just software</span>
+      </h1>
+      <p class="bubble">From applications and open source to community and consulting, we believe technology is about more than the code we write.</p>
+      <div class="home-hero-actions">
+        <a class="comic-btn comic-btn-yellow" href="#lineup">See the lineup</a>
+        <a class="comic-btn" href="/contact/">Let's Chat</a>
       </div>
     </div>
+    <div class="home-hero-frame">
+      <img src="{{ '/assets/images/home/jumbotron.jpg' | relative_url }}" alt="Illustration of a developer surrounded by code windows, gears and diagrams">
+    </div>
+  </div>
+</section>
+
+{% capture ticker_items %}
+<span>More than just software</span><span class="ticker-star" aria-hidden="true">&#9733;</span>
+<span>Weekly Dev Chat &middot; Tuesdays 12pm Alberta Time</span><span class="ticker-star" aria-hidden="true">&#9733;</span>
+<span>Mini-Compressor for Windows</span><span class="ticker-star" aria-hidden="true">&#9733;</span>
+<span>Open source on GitHub</span><span class="ticker-star" aria-hidden="true">&#9733;</span>
+<span>New episodes of the SaturdayMP Show</span><span class="ticker-star" aria-hidden="true">&#9733;</span>
+<span>Legacy systems? Let&rsquo;s chat</span><span class="ticker-star" aria-hidden="true">&#9733;</span>
+{% endcapture %}
+<div class="ticker-band">
+  <div class="ticker bang">
+    <div class="ticker-group">{{ ticker_items }}</div>
+    <div class="ticker-group" aria-hidden="true">{{ ticker_items }}</div>
+  </div>
+</div>
+
+<section id="lineup" class="home-lineup">
+  <div class="home-wrap">
+    <div class="home-lineup-header">
+      <h2 class="bang">The Saturday Morning Lineup</h2>
+      <p>Five things we're working on, all from one basement in Edmonton. Pick a channel.</p>
+    </div>
+    <div class="row g-5 home-lineup-row">
+      <div class="col-md-6 col-lg-4">{% include panels/consulting.html %}</div>
+      <div class="col-md-6 col-lg-4">{% include panels/mini_compressor.html %}</div>
+      <div class="col-md-12 col-lg-4">{% include panels/weekly_dev_chat.html %}</div>
+      <div class="col-lg-6">{% include panels/open_source.html %}</div>
+      <div class="col-lg-6">{% include panels/show.html %}</div>
+    </div>
+  </div>
+</section>
+
+<section class="home-cta dots-light">
+  <div class="home-wrap home-cta-inner">
+    <div class="home-cta-text">
+      <h2 class="bang">Got a project? Let's chat!</h2>
+      <p>Legacy system that needs modernizing, a second opinion on your code, or just want to say hi. We're happy to talk.</p>
+    </div>
+    {% include consult_button.html %}
   </div>
 </section>

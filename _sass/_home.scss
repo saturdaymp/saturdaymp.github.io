@@ -1,37 +1,178 @@
-.home-jumbotron {
-  margin-bottom: 0;
+// Home page: hero, lineup section and closing call to action.
+
+.home-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-.home-jumbotron-image {
-  padding: 0;
-  text-align: center;
+// Hero
+.home-hero {
+  padding: 80px 48px 96px;
+  background-color: $comic-sky;
+  overflow: hidden;
+
+  @media (max-width: 767.98px) {
+    padding: 56px 20px 72px;
+  }
+}
+
+.home-hero-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 56px;
+}
+
+.home-hero-text {
+  flex: 1 1 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  min-width: 0;
+}
+
+.home-hero-title {
+  margin: 0;
+  font-size: 120px;
+  line-height: 0.9;
+  color: #FFFFFF;
+  text-shadow: 6px 6px 0 $comic-navy;
+  transform: rotate(-2deg);
+
+  span {
+    display: block;
+  }
+
+  @media (max-width: 767.98px) {
+    font-size: 72px;
+  }
+}
+
+.home-hero-title-accent {
+  color: $comic-sun;
+}
+
+.home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.home-hero-frame {
+  flex: 1 1 440px;
+  height: 400px;
+  overflow: hidden;
   background-color: #AEBFC9;
+  border: 6px solid $comic-sun;
+  outline: 4px solid $comic-navy;
+  box-shadow: 14px 14px 0 $comic-navy;
+  transform: rotate(2deg);
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @media (max-width: 767.98px) {
+    height: 260px;
+    transform: none;
+  }
 }
 
-.home-tagline {
-  background-color: #0099CC;
-  color: #F7F7F7;
+// Lineup
+.home-lineup {
+  padding: 96px 48px 112px;
+  background-color: #FFFFFF;
+
+  @media (max-width: 767.98px) {
+    // At least 24px so the Bootstrap g-5 row's negative margins don't overflow.
+    padding: 72px 24px 88px;
+  }
+}
+
+.home-lineup-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 56px;
   text-align: center;
-  padding-top: 32px;
-  padding-bottom: 32px;
+
+  h2 {
+    margin: 0;
+    font-size: 80px;
+    line-height: 0.95;
+    color: $comic-navy;
+
+    @media (max-width: 767.98px) {
+      font-size: 52px;
+    }
+  }
+
+  p {
+    margin: 0;
+    max-width: 620px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: $comic-muted;
+  }
 }
 
-.home-tagline .container {
-  margin-bottom: 30px;
+// Closing call to action
+.home-cta {
+  padding: 88px 48px;
+  background-color: $comic-navy;
+
+  @media (max-width: 767.98px) {
+    padding: 64px 20px;
+  }
+
+  .comic-btn {
+    padding: 18px 28px;
+    font-size: 19px;
+    border-color: #FFFFFF;
+    box-shadow: 6px 6px 0 $comic-sky;
+
+    &:hover,
+    &:focus-visible {
+      box-shadow: 8px 8px 0 $comic-sky;
+    }
+  }
 }
 
-.home-boxes {
-  margin-bottom: 35px;
+.home-cta-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
 }
 
-.home-card {
-  width: 280px;
-  color: #F7F7F7;
-  margin-top: 20px;
-  margin-bottom: 20px;
-}
+.home-cta-text {
+  flex: 1 1 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 
-.home-card p {
-  font-size: 22px;
-  font-weight: normal;
+  h2 {
+    margin: 0;
+    font-size: 76px;
+    line-height: 0.95;
+    color: $comic-sun;
+    text-shadow: 5px 5px 0 $comic-sky;
+
+    @media (max-width: 767.98px) {
+      font-size: 52px;
+    }
+  }
+
+  p {
+    margin: 0;
+    max-width: 560px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: $comic-mist;
+  }
 }

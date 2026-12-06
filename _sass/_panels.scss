@@ -1,0 +1,483 @@
+// Lineup panels. Every panel shares the comic frame (navy border, hard
+// shadow, slight tilt). Inside, each one borrows the look of the site
+// it links to.
+
+.panel {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 30px;
+  border: 4px solid $comic-navy;
+  border-radius: 4px;
+  box-shadow: 8px 8px 0 $comic-navy;
+  background-color: #FFFFFF;
+  color: $comic-navy;
+  transform: rotate(var(--panel-tilt, 0deg));
+  transition: transform 0.15s ease;
+
+  &:hover {
+    transform: rotate(0deg) translate(-3px, -3px);
+  }
+
+  h3 {
+    margin: 0;
+  }
+
+  p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  // Tilts are fun on wide screens but just look broken on a phone.
+  @media (max-width: 991.98px) {
+    transform: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+// Coloured header bar that runs edge to edge across the top of a panel.
+.panel-strip {
+  margin: -30px -30px 0;
+  padding: 24px 30px 20px;
+  border-bottom: 4px solid $comic-navy;
+}
+
+.panel-label {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+// Comic sticker that hangs off the top-right corner.
+.panel-sticker {
+  position: absolute;
+  top: -16px;
+  right: 24px;
+  z-index: 1;
+  padding: 4px 12px;
+  border: 3px solid $comic-navy;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+}
+
+.panel-cta {
+  margin-top: auto;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+// 1. Consulting: saturdaymp.com's blue band, Montserrat and yellow offset.
+.panel-consulting {
+  --panel-tilt: -1deg;
+  color: #212529;
+  box-shadow: 8px 8px 0 $comic-sun;
+
+  .panel-strip {
+    background-color: $comic-sky;
+  }
+
+  h3 {
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #FFFFFF;
+  }
+
+  .panel-label {
+    color: #007399;
+  }
+
+  .panel-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      padding: 6px 10px;
+      border-radius: 6px;
+      background-color: #E3F3FA;
+      color: #005470;
+      font-size: 13px;
+      font-weight: 700;
+    }
+  }
+
+  .panel-cta {
+    border: 3px solid $comic-navy;
+    border-radius: 8px;
+    background-color: #007399;
+    color: #FFFFFF;
+    font-size: 16px;
+    box-shadow: 4px 4px 0 $comic-navy;
+
+    &:hover,
+    &:focus-visible {
+      background-color: #005470;
+      color: #FFFFFF;
+    }
+  }
+}
+
+// 2. Mini-Compressor: mini-compressor.com's royal blue, yellow and Bangers.
+.panel-mc {
+  --panel-tilt: 0.8deg;
+  border-color: #1B2440;
+  border-radius: 10px;
+  box-shadow: 8px 8px 0 #1B2440;
+  background-color: #2B59C3;
+  color: #FFFFFF;
+
+  .panel-mc-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    img {
+      flex: none;
+      width: 56px;
+      height: 56px;
+      border: 3px solid #1B2440;
+      border-radius: 10px;
+    }
+  }
+
+  h3 {
+    font-size: 40px;
+    line-height: 1;
+    color: #FFFFFF;
+  }
+
+  .panel-label {
+    color: #DCE6FF;
+  }
+
+  .panel-mc-tagline {
+    font-size: 30px;
+    line-height: 1;
+    color: $comic-sun;
+  }
+
+  .panel-cta {
+    border: 2px solid #1B2440;
+    border-radius: 10px;
+    background-color: $comic-sun;
+    color: #1B2440;
+    box-shadow: 4px 4px 0 #1B2440;
+
+    &:hover,
+    &:focus-visible {
+      color: #1B2440;
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 #1B2440;
+    }
+  }
+}
+
+// 3. Weekly Dev Chat: weeklydevchat.com's teal and logo.
+.panel-wdc {
+  --panel-tilt: -0.6deg;
+  color: #263238;
+
+  .panel-strip {
+    // Extra top room so the sticker doesn't cover the logo.
+    padding-top: 44px;
+    padding-bottom: 22px;
+    background-color: #0E8986;
+  }
+
+  h3 {
+    line-height: 0;
+
+    img {
+      height: 64px;
+      width: auto;
+    }
+  }
+
+  .panel-sticker {
+    background-color: #FFFFFF;
+    color: #0B7471;
+    transform: rotate(-3deg);
+  }
+
+  .panel-label {
+    color: #0B7471;
+  }
+
+  .panel-cta {
+    border: 3px solid $comic-navy;
+    background-color: #0B7471;
+    color: #FFFFFF;
+    box-shadow: 4px 4px 0 $comic-navy;
+
+    &:hover,
+    &:focus-visible {
+      color: #FFFFFF;
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 $comic-navy;
+    }
+  }
+}
+
+// 4. Open Source: GitHub's dark theme, repo cards and green button.
+.panel-oss {
+  --panel-tilt: 0.6deg;
+  border-radius: 6px;
+  background-color: #0D1117;
+  color: #F0F6FC;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
+
+  p {
+    color: #D1D9E0;
+  }
+
+  .panel-oss-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #30363D;
+
+    svg {
+      flex: none;
+    }
+  }
+
+  .panel-oss-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  h3 {
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #F0F6FC;
+  }
+
+  .panel-oss-org {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 14px;
+    color: #9198A1;
+  }
+
+  .panel-oss-pill {
+    margin-left: auto;
+    padding: 3px 10px;
+    border: 1px solid #30363D;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #9198A1;
+  }
+
+  .panel-oss-repos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+
+    @media (max-width: 575.98px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .panel-oss-repo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px 16px;
+    border: 1px solid #30363D;
+    border-radius: 6px;
+    background-color: #161B22;
+    text-decoration: none;
+
+    &:hover .panel-oss-repo-name,
+    &:focus-visible .panel-oss-repo-name {
+      text-decoration: underline;
+    }
+  }
+
+  .panel-oss-repo-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #4493F8;
+    overflow-wrap: anywhere;
+  }
+
+  .panel-oss-repo-desc,
+  .panel-oss-repo-lang {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #9198A1;
+  }
+
+  .panel-oss-repo-lang {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+  }
+
+  .panel-oss-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+  }
+
+  .panel-cta {
+    border: 1px solid #2EA043;
+    border-radius: 6px;
+    background-color: #238636;
+    color: #FFFFFF;
+    font-weight: 600;
+
+    &:hover,
+    &:focus-visible {
+      background-color: #29903B;
+      color: #FFFFFF;
+    }
+  }
+}
+
+// 5. SaturdayMP Show: YouTube's white card, red play logo and Roboto.
+.panel-show {
+  --panel-tilt: -0.8deg;
+  border-radius: 12px;
+  color: #0F0F0F;
+  font-family: 'Roboto', Arial, sans-serif;
+
+  .panel-sticker {
+    background-color: #CC0000;
+    color: #FFFFFF;
+    letter-spacing: 0.06em;
+    transform: rotate(4deg);
+  }
+
+  .panel-show-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    svg {
+      flex: none;
+    }
+  }
+
+  h3 {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #0F0F0F;
+  }
+
+  .panel-show-body {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .panel-show-thumb {
+    position: relative;
+    flex: 1 1 220px;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #0F0F0F;
+
+    img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+
+  .panel-show-play {
+    position: relative;
+    width: 68px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background-color: #FF0000;
+  }
+
+  .panel-show-text {
+    flex: 1 1 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .panel-label {
+    letter-spacing: 0.08em;
+    color: #606060;
+  }
+
+  .panel-show-latest {
+    font-size: 14px;
+    font-weight: 500;
+    color: #606060;
+  }
+
+  .panel-show-actions {
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+
+    .panel-cta {
+      margin-top: 0;
+    }
+  }
+
+  .panel-cta {
+    border-radius: 999px;
+    background-color: #CC0000;
+    color: #FFFFFF;
+    font-weight: 500;
+    padding: 11px 20px;
+
+    &:hover,
+    &:focus-visible {
+      background-color: #A80000;
+      color: #FFFFFF;
+    }
+  }
+
+  .panel-show-more {
+    font-size: 15px;
+    font-weight: 500;
+    color: #0F0F0F;
+  }
+}

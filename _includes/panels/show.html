@@ -1,0 +1,32 @@
+{% assign latest_video = site.data.youtube_videos | first %}
+<article class="panel panel-show">
+  <span class="panel-sticker bang">On Air</span>
+  <div class="panel-show-title">
+    <svg aria-hidden="true" width="40" height="28" viewBox="0 0 40 28"><rect width="40" height="28" rx="8" fill="#FF0000"></rect><polygon points="16 8 27 14 16 20" fill="#FFFFFF"></polygon></svg>
+    <h3>SaturdayMP Show</h3>
+  </div>
+  <div class="panel-show-body">
+    {% if latest_video and latest_video.id != "PLACEHOLDER" %}
+    <a class="panel-show-thumb" href="https://www.youtube.com/watch?v={{ latest_video.id }}">
+      <img src="{{ latest_video.thumbnail | relative_url }}" alt="" loading="lazy">
+      <span class="panel-show-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><polygon points="8 5 20 12 8 19" fill="#FFFFFF"></polygon></svg></span>
+      <span class="visually-hidden">Watch the latest episode: {{ latest_video.title }}</span>
+    </a>
+    {% else %}
+    <div class="panel-show-thumb" aria-hidden="true">
+      <span class="panel-show-play"><svg width="22" height="22" viewBox="0 0 24 24"><polygon points="8 5 20 12 8 19" fill="#FFFFFF"></polygon></svg></span>
+    </div>
+    {% endif %}
+    <div class="panel-show-text">
+      <span class="panel-label">No. 5 &middot; YouTube</span>
+      <p>Mostly live videos about software development. Largely unedited, so you see the wins and the setbacks.</p>
+      {% if latest_video and latest_video.id != "PLACEHOLDER" %}
+      <p class="panel-show-latest">Latest: {{ latest_video.title }}</p>
+      {% endif %}
+    </div>
+  </div>
+  <div class="panel-show-actions">
+    <a class="panel-cta" href="https://www.youtube.com/@saturdaymp">Watch on YouTube</a>
+    <a class="panel-show-more" href="/videos/">More videos</a>
+  </div>
+</article>
