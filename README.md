@@ -42,7 +42,7 @@ The site will be available at:
 
 ```
 _data/          Site data files (YouTube video metadata)
-_includes/      Reusable HTML partials (header, footer, boxes, buttons)
+_includes/      Reusable HTML partials (header, footer, home page panels, buttons)
 _layouts/       Page layouts (default.html)
 _plugins/       Custom Jekyll plugins for the Bootstrap gem integration
 _sass/          Per-page Sass partials
