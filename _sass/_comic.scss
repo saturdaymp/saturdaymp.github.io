@@ -1,0 +1,130 @@
+// Shared "Saturday Morning Comics" styles: colours, comic lettering,
+// halftone dots, speech bubble, chunky buttons and the scrolling ticker.
+
+$comic-navy: #12263A;
+$comic-navy-dark: #0B1825;
+$comic-sky: #0098CD;
+$comic-sun: #FFCD34;
+$comic-muted: #33475B;
+$comic-mist: #DCE6EE;
+
+// Comic book lettering (Bangers).
+.bang {
+  font-family: 'Bangers', Impact, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+// Halftone dot backgrounds.
+.dots {
+  background-image: radial-gradient(rgba(18, 38, 58, 0.16) 2px, transparent 2.6px);
+  background-size: 18px 18px;
+}
+
+.dots-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 2px, transparent 2.6px);
+  background-size: 18px 18px;
+}
+
+// Chunky outlined button with a hard offset shadow.
+.comic-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 22px;
+  border: 3px solid $comic-navy;
+  background-color: #FFFFFF;
+  color: $comic-navy;
+  font-weight: 800;
+  font-size: 17px;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 $comic-navy;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover,
+  &:focus-visible {
+    color: $comic-navy;
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 $comic-navy;
+  }
+}
+
+.comic-btn-yellow {
+  background-color: $comic-sun;
+}
+
+// White speech bubble with a tail pointing up.
+.bubble {
+  position: relative;
+  margin: 0;
+  max-width: 520px;
+  padding: 20px 24px;
+  background-color: #FFFFFF;
+  border: 3px solid $comic-navy;
+  border-radius: 18px;
+  box-shadow: 6px 6px 0 $comic-navy;
+  color: $comic-navy;
+  font-size: 19px;
+  line-height: 1.55;
+
+  &::after,
+  &::before {
+    content: "";
+    position: absolute;
+    border-style: solid;
+  }
+
+  &::after {
+    left: 44px;
+    top: -18px;
+    border-width: 0 14px 18px 14px;
+    border-color: transparent transparent $comic-navy transparent;
+  }
+
+  &::before {
+    left: 48px;
+    top: -11px;
+    z-index: 1;
+    border-width: 0 10px 13px 10px;
+    border-color: transparent transparent #FFFFFF transparent;
+  }
+}
+
+// Scrolling yellow ticker band.
+.ticker-band {
+  overflow: hidden;
+  padding: 14px 0;
+  background-color: $comic-sun;
+  border-top: 4px solid $comic-navy;
+  border-bottom: 4px solid $comic-navy;
+}
+
+.ticker {
+  display: flex;
+  gap: 28px;
+  width: max-content;
+  white-space: nowrap;
+  font-size: 30px;
+  color: $comic-navy;
+  animation: ticker-scroll 40s linear infinite;
+}
+
+.ticker-star {
+  color: $comic-sky;
+}
+
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker {
+    animation: none;
+  }
+
+  .comic-btn {
+    transition: none;
+  }
+}
