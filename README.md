@@ -41,14 +41,12 @@ The site will be available at:
 ## Project Structure
 
 ```
-_data/          Site data files (YouTube video metadata)
 _includes/      Reusable HTML partials (header, footer, home page panels, buttons)
 _layouts/       Page layouts (default.html)
 _plugins/       Custom Jekyll plugins for the Bootstrap gem integration
 _sass/          Per-page Sass partials
 assets/         CSS entry points, images, and vendored Bootstrap JS
-pages/          Site pages (home, about, contact, videos)
-scripts/        Helper scripts (YouTube video fetcher)
+pages/          Site pages (home, about, contact)
 .github/        GitHub Actions workflows and Dependabot configuration
 ```
 
@@ -87,57 +85,6 @@ This website automatically deploys to GitHub Pages using GitHub Actions. The dep
 The site is built using the production Jekyll environment and is available at [https://saturdaymp.github.io](https://saturdaymp.github.io).
 
 **Note**: When adding new configuration files, documentation files, or development-related files to the repository, remember to update the `exclude` list in `_config.yml` to prevent them from being processed and published to the live site.
-
-## YouTube Videos Integration
-
-The site displays videos from The SaturdayMP Show YouTube channel. A GitHub Actions workflow automatically fetches the latest videos weekly.
-
-### Setup
-
-1. **Create a YouTube Data API Key**:
-   - Go to [Google Cloud Console](https://console.cloud.google.com/)
-   - Create a project and enable YouTube Data API v3
-   - Create an API key
-
-2. **Add GitHub Secret**:
-   - Go to repository Settings > Secrets and variables > Actions
-   - Add secret: `YOUTUBE_API_KEY` with your API key
-
-3. **Enable Auto-merge**:
-   - Go to repository Settings > General > Pull Requests
-   - Enable "Allow auto-merge"
-
-4. **Run the Workflow**:
-   - Go to Actions > "Fetch YouTube Videos"
-   - Click "Run workflow" to fetch videos
-
-The workflow runs automatically every Sunday at midnight UTC, creating a PR that auto-merges when checks pass. When the PR is merged, the Jekyll deployment workflow is triggered to rebuild and deploy the site with the new videos.
-
-### How It Works
-
-The fetch script (`scripts/fetch-youtube-videos.sh`) does the following:
-
-1. **Fetches video metadata** from the YouTube PlaylistItems API (paginated)
-2. **Fetches view counts** from the YouTube Videos API (batched by 50)
-3. **Downloads thumbnails** to `assets/images/youtube-thumbnails/` as `<video-id>.jpg`. Existing thumbnails are only re-downloaded if the remote file is newer (using `curl -z`).
-4. **Saves video data** to `_data/youtube_videos.json` with local thumbnail paths
-
-### Videos Page
-
-The videos page (`pages/videos.html`) displays:
-
-- **Latest Episode**: Featured video with embedded player
-- **Recent Episodes**: The next 3 most recent videos
-- **Most Popular**: Top 3 videos by view count
-- **Discover Something New**: 3 randomly selected videos with a Shuffle button to pick new ones (client-side randomization with fade animation)
-
-### Manual Testing
-
-You can test the fetch script locally:
-
-```bash
-YOUTUBE_API_KEY=your_key ./scripts/fetch-youtube-videos.sh
-```
 
 ## Security
 

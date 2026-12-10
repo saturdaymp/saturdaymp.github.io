@@ -34,4 +34,3 @@ exclude:
   - AGENTS.md
   - SECURITY.md
   - CONTRIBUTING.md
-  - scripts/
