@@ -1,12 +1,93 @@
 [
   {
+    "id": "EURwNzjyGSM",
+    "title": "Advent of Cyber Day 7 - Home (Page) Alone (Clip)",
+    "description": "We dig into how a phishing page captures vital information.  Also dig into what code behind for a website looks like and what information is sent from the server to your browser and vice versa.\n\nClip from: https://youtube.com/live/rRMgEucw6vc",
+    "publishedAt": "2026-12-12T11:00:22Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/EURwNzjyGSM.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/EURwNzjyGSM/mqdefault.jpg",
+    "viewCount": 11
+  },
+  {
+    "id": "g_e2gDNx-HU",
+    "title": "Two-factor authentication works",
+    "description": "We discuss how having 2FA setup saved my personal Gmail account from getting hacked.\n\nClip from: https://youtube.com/live/rRMgEucw6vc",
+    "publishedAt": "2026-12-11T16:00:06Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/g_e2gDNx-HU.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/g_e2gDNx-HU/mqdefault.jpg",
+    "viewCount": 53
+  },
+  {
+    "id": "bSaXnO5iEaA",
+    "title": "Advent of Cyber Day 5 - Open House (Clip)",
+    "description": "We investigate how the attacker got all the information they needed for the phishing email using open-source intelligence (OSINT).  Also a reminder to always check the robots.txt file when doing a CTF challenge.\n\nClip from: https://youtube.com/live/rRMgEucw6vc",
+    "publishedAt": "2026-12-11T11:00:26Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/bSaXnO5iEaA.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/bSaXnO5iEaA/mqdefault.jpg",
+    "viewCount": 0
+  },
+  {
+    "id": "-5dS7eZwCp4",
+    "title": "Advent of Cyber 2026 Day 2 - Key Under the Mat (Clip)",
+    "description": "We solve @RealTryHackMe Advent of Cyber 2026 Day 2 (Key Under the Mat) challenge.  It focuses on password best practices such as length, reuse, and password managers.\n\nClip from: https://youtube.com/live/rRMgEucw6vc\n\nP.S. - Thumbnail was created using YouTube AI.  I still have a bow tie, but now I have cool hair and eyes.  It really wanted to use the McSkidy panicked face in the thumbnail.  I'm assuming the YouTube algorithm, and people clicking, like panic or distressed faces.",
+    "publishedAt": "2026-12-10T10:00:14Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/-5dS7eZwCp4.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/-5dS7eZwCp4/mqdefault.jpg",
+    "viewCount": 0
+  },
+  {
+    "id": "xUOAZoi9YiE",
+    "title": "Files can have hidden data in them",
+    "description": "Show and discuss how files, like pictures and PDFs, can have hidden data.\n\nClip from: https://youtube.com/live/rRMgEucw6vc",
+    "publishedAt": "2026-12-09T18:00:01Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/xUOAZoi9YiE.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/xUOAZoi9YiE/mqdefault.jpg",
+    "viewCount": 56
+  },
+  {
+    "id": "luvkYyjM1Rg",
+    "title": "Advent of Cyber 2026 Day 1 - Who's Home? (Clip)",
+    "description": "We solve@RealTryHackMe Advent of Cyber 2026 Day 1 (Who's Home) challenge.  It focuses on Windows workstation security and mimics the Windows Event Viewer, Users and Groups, etc.\n\nClip from: https://youtube.com/live/rRMgEucw6vc",
+    "publishedAt": "2026-12-09T06:00:33Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/luvkYyjM1Rg.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/luvkYyjM1Rg/mqdefault.jpg",
+    "viewCount": 0
+  },
+  {
+    "id": "43-LDLFZK2Y",
+    "title": "Solving puzzles is fun even if AI can solve it for you",
+    "description": "Puzzles are just fun to solve, even if a coding agent or other tool can do it for you.\n\nClip from: https://youtube.com/live/rRMgEucw6vc",
+    "publishedAt": "2026-12-08T20:54:41Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/43-LDLFZK2Y.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/43-LDLFZK2Y/mqdefault.jpg",
+    "viewCount": 10
+  },
+  {
+    "id": "rRMgEucw6vc",
+    "title": "Advent of Cyber 2026 (SaturdayMP Show #127)",
+    "description": "We try to solve as many of @RealTryHackMe Advent of Cyber 2026 problems as we can in an hour or two.\n\n00:00 Intro & what is Advent of Cyber\n05:08 Prologue: 3D game & mouse sensitivity struggles\n09:32 Day 1: Who's Home? (Windows accounts & Event Viewer)\n19:30 Investigating local users, groups & Event Viewer logs\n31:35 Checking alibis & finding the suspect\n39:55 Day 2: Key Under the Mat (Password security)\n43:48 SecLists, Have I Been Pwned & credential stuffing\n51:35 Password managers & multi-factor authentication\n58:16 Elf Robin's password checklist game\n1:04:05 Stalker's Notebook: OSINT password guessing\n1:15:43 Credential stuffing simulation & fixing reused passwords\n1:27:19 Day 7: Web fundamentals (HTML, CSS & requests)\n1:36:13 Day 5: OSINT & connecting via OpenVPN\n1:44:29 Exploring robots.txt & archive pages\n1:47:08 Extracting PDF metadata with ExifTool\n1:53:40 Wrap-up, Weekly Dev Chat & final thoughts\n\nAdvent of Cyber:\nhttps://tryhackme.com/adventofcyber26\n\nWeekly Dev Chat:\nhttps://weeklydevchat.com\n\nOmar:\nhttps://www.ashour.ca/\n\nSaturdayMP:\nhttps://saturdaymp.com/\n\nHave a question you want answered in a future video? A challenging or\ninteresting problem you want to see solved? Constructive feedback? Then\ncomment, DM, or send an email to ask@saturdaymp.com.\n\nFound this video useful? Then help others find it by liking, subscribing, sharing, and/or sponsoring:\n\nhttps://github.com/sponsors/saturdaymp\n\nThanks for watching!\n\nRecorded: 2026-12-07",
+    "publishedAt": "2026-12-08T06:26:18Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/rRMgEucw6vc.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/rRMgEucw6vc/mqdefault.jpg",
+    "viewCount": 12
+  },
+  {
+    "id": "Ty1k_e6Ko7Y",
+    "title": "Solving Automated Pleasantries in 7 Billion Humans (Clip)",
+    "description": "We solve the Automated Pleasantries level, including the speed and size challenges.  I'm excited to solve more puzzles with the new Tell and Listen commands that mimic inter-process communication.\n\nClip from: https://youtube.com/live/rjGA7UcSdBU\n\nP.S. - The YouTube AI wanted to give my avatar a beard again.  It also gave me a bow tie to make me look fancy.  Prompted it to remove the beard but kept the bowtie.",
+    "publishedAt": "2026-12-06T06:00:02Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/Ty1k_e6Ko7Y.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/Ty1k_e6Ko7Y/mqdefault.jpg",
+    "viewCount": 253
+  },
+  {
     "id": "VJ07NkGqj1k",
     "title": "Solving Compulsory Romance in 7 Billion Humans (Clip)",
     "description": "Our introduction to the new Tell and Listen commands.  Not a hard puzzle, but it did make us laugh.  W also did learn that else if faster than another if.  We did solve both the size and speed challenges.\n\nClip from: https://youtube.com/live/rjGA7UcSdBU\n\nP.S. - Thumbnail created by YouTube AI.  Another avatar of me with a bow tie.  I need to look when the AI started giving me a bow tie.\n\nYouTube AI did create on thumbnail that I loved but didn't use because it was nothing like 7 Billion Humans.  It has a 2D RPG game look with two people in a purple heart-shaped room.  Great image but didn't imply 7 Billion Humans at all.",
     "publishedAt": "2026-12-05T06:00:05Z",
     "thumbnail": "/assets/images/youtube-thumbnails/VJ07NkGqj1k.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/VJ07NkGqj1k/mqdefault.jpg",
-    "viewCount": 70
+    "viewCount": 189
   },
   {
     "id": "SkrLNWSpi9w",
@@ -15,7 +96,7 @@
     "publishedAt": "2026-12-04T12:00:26Z",
     "thumbnail": "/assets/images/youtube-thumbnails/SkrLNWSpi9w.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/SkrLNWSpi9w/mqdefault.jpg",
-    "viewCount": 2
+    "viewCount": 5
   },
   {
     "id": "xVPpBCWFDPk",
@@ -24,7 +105,7 @@
     "publishedAt": "2026-12-03T14:30:25Z",
     "thumbnail": "/assets/images/youtube-thumbnails/xVPpBCWFDPk.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/xVPpBCWFDPk/mqdefault.jpg",
-    "viewCount": 57
+    "viewCount": 79
   },
   {
     "id": "Qj-5F5lroeA",
@@ -33,7 +114,7 @@
     "publishedAt": "2026-12-02T11:00:01Z",
     "thumbnail": "/assets/images/youtube-thumbnails/Qj-5F5lroeA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/Qj-5F5lroeA/mqdefault.jpg",
-    "viewCount": 688
+    "viewCount": 690
   },
   {
     "id": "rjGA7UcSdBU",
@@ -42,7 +123,7 @@
     "publishedAt": "2026-12-01T05:37:37Z",
     "thumbnail": "/assets/images/youtube-thumbnails/rjGA7UcSdBU.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/rjGA7UcSdBU/mqdefault.jpg",
-    "viewCount": 73
+    "viewCount": 75
   },
   {
     "id": "wcojBSWhUqE",
@@ -51,7 +132,7 @@
     "publishedAt": "2026-11-25T11:00:27Z",
     "thumbnail": "/assets/images/youtube-thumbnails/wcojBSWhUqE.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/wcojBSWhUqE/mqdefault.jpg",
-    "viewCount": 1015
+    "viewCount": 1017
   },
   {
     "id": "YuR5LMcEpp4",
@@ -60,7 +141,7 @@
     "publishedAt": "2026-11-24T05:30:21Z",
     "thumbnail": "/assets/images/youtube-thumbnails/YuR5LMcEpp4.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/YuR5LMcEpp4/mqdefault.jpg",
-    "viewCount": 26
+    "viewCount": 27
   },
   {
     "id": "0XWP23aGqy0",
@@ -159,7 +240,7 @@
     "publishedAt": "2026-10-27T05:29:53Z",
     "thumbnail": "/assets/images/youtube-thumbnails/cpykvaeD7Kg.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/cpykvaeD7Kg/mqdefault.jpg",
-    "viewCount": 12
+    "viewCount": 13
   },
   {
     "id": "xGXalNYKN5I",
@@ -168,7 +249,7 @@
     "publishedAt": "2026-10-22T16:21:18Z",
     "thumbnail": "/assets/images/youtube-thumbnails/xGXalNYKN5I.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/xGXalNYKN5I/mqdefault.jpg",
-    "viewCount": 6
+    "viewCount": 8
   },
   {
     "id": "94TWzqSPhAQ",
@@ -186,7 +267,7 @@
     "publishedAt": "2026-10-18T13:14:50Z",
     "thumbnail": "/assets/images/youtube-thumbnails/5I4wwwEKBGI.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/5I4wwwEKBGI/mqdefault.jpg",
-    "viewCount": 16
+    "viewCount": 17
   },
   {
     "id": "Rd_yUK-cNbA",
@@ -384,7 +465,7 @@
     "publishedAt": "2026-06-16T06:04:37Z",
     "thumbnail": "/assets/images/youtube-thumbnails/tC3X3xE3n0g.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/tC3X3xE3n0g/mqdefault.jpg",
-    "viewCount": 11
+    "viewCount": 12
   },
   {
     "id": "zsAPbkZS9sA",
@@ -609,7 +690,7 @@
     "publishedAt": "2025-12-18T13:27:47Z",
     "thumbnail": "/assets/images/youtube-thumbnails/1qmdQy2FgA4.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/1qmdQy2FgA4/mqdefault.jpg",
-    "viewCount": 4
+    "viewCount": 5
   },
   {
     "id": "FCAHNP9kJ3U",
@@ -618,7 +699,7 @@
     "publishedAt": "2025-12-10T22:28:07Z",
     "thumbnail": "/assets/images/youtube-thumbnails/FCAHNP9kJ3U.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/FCAHNP9kJ3U/mqdefault.jpg",
-    "viewCount": 8
+    "viewCount": 9
   },
   {
     "id": "7EN_NzzzRnM",
@@ -726,7 +807,7 @@
     "publishedAt": "2025-02-05T07:00:11Z",
     "thumbnail": "/assets/images/youtube-thumbnails/CzHv3uY2KiU.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/CzHv3uY2KiU/mqdefault.jpg",
-    "viewCount": 122
+    "viewCount": 123
   },
   {
     "id": "AT8w2fsgzsA",
@@ -825,7 +906,7 @@
     "publishedAt": "2024-11-01T20:39:39Z",
     "thumbnail": "/assets/images/youtube-thumbnails/DtALrnKT1r4.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/DtALrnKT1r4/mqdefault.jpg",
-    "viewCount": 28
+    "viewCount": 29
   },
   {
     "id": "Bbnn8ms322U",
@@ -1086,7 +1167,7 @@
     "publishedAt": "2023-12-26T17:51:34Z",
     "thumbnail": "/assets/images/youtube-thumbnails/uBnua-JZrec.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/uBnua-JZrec/mqdefault.jpg",
-    "viewCount": 322
+    "viewCount": 323
   },
   {
     "id": "05KtqwobX5Y",
@@ -1158,7 +1239,7 @@
     "publishedAt": "2023-11-01T21:27:23Z",
     "thumbnail": "/assets/images/youtube-thumbnails/mSG0Fj-qwyY.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/mSG0Fj-qwyY/mqdefault.jpg",
-    "viewCount": 219
+    "viewCount": 220
   },
   {
     "id": "U8YmtsiNjyA",
@@ -1185,7 +1266,7 @@
     "publishedAt": "2023-10-11T02:09:30Z",
     "thumbnail": "/assets/images/youtube-thumbnails/gR4w9trH9pA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/gR4w9trH9pA/mqdefault.jpg",
-    "viewCount": 391
+    "viewCount": 392
   },
   {
     "id": "3EPNI5ge90g",
