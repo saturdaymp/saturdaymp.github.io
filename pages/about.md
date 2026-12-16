@@ -14,7 +14,7 @@ description: Learn about Saturday Morning Productions - our story, mission, and 
       </h1>
       <p class="bubble">Basement-based software development in Edmonton since February 2009.</p>
     </div>
-    <div class="home-hero-frame about-hero-frame">
+    <div class="home-hero-frame home-hero-frame-wide">
       <img src="{{ '/assets/images/about/about_us_header_image.svg' | relative_url }}" alt="">
     </div>
   </div>

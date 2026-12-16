@@ -1,92 +1,93 @@
-.contact-image {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    max-height: 350px;
-    background-color: #AEBFC9;
-}
+// Contact page. Reuses the home page hero (see _home.scss) and the
+// ticker band and panel frames; only the parts unique to this page live here.
 
-.contact-summary-section {
-    background-color: #0098cd;
-}
+// Static version of the yellow ticker band for the business hours.
+.contact-hours {
+  padding: 18px 20px;
+  text-align: center;
+  color: $comic-navy;
 
-.contact-summary {
-    color: #FFFFFF;
-    text-align: center;
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
-    padding-bottom: 30px;
-}
+  p {
+    margin: 0;
+  }
 
-.contact-feedback-paragraph {
-    color: #555555;
-    font-weight: 550;
-}
+  .bang {
+    font-size: 30px;
+  }
 
-.contact-email-link {
-    color: #FFFFFF;
-    padding-left: 20px;
-    margin-bottom: 20px;
-}
-
-.contact-email-link:hover {
-    color: #FFFFFF;
-}
-
-.contact-business-hours-sub-text {
-    color: #737373;
-    text-align: center;
-}
-
-.contactus-header {
-    text-align: center;
-    padding-top: 20px;
-    padding-bottom: 10px;
-}
-
-.contact-business-hours-header {
-    text-align: center;
-    margin-top: 25px;
-    color: #0098cd;
-}
-
-.contact-feedback-header {
-    color: #555555;
+  .contact-hours-note {
+    font-size: 15px;
     font-weight: 600;
+  }
 }
 
-.contact-email-box-header {
-    color: #FFFFFF;
-    padding-top: 20px;
+.contact-main {
+  padding: 96px 48px 112px;
+  background-color: #FFFFFF;
+
+  @media (max-width: 767.98px) {
+    padding: 72px 20px 88px;
+  }
 }
 
-.contact-btns {
-    text-align: center;
+.contact-main-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 56px;
 }
 
-.contact-btn {
-    margin-right: 50px;
-    margin-bottom: 50px;
-    min-width: 300px;
+.contact-feedback {
+  flex: 1 1 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  h2 {
+    margin: 0;
+    font-size: 64px;
+    line-height: 0.95;
+    color: $comic-navy;
+
+    @media (max-width: 767.98px) {
+      font-size: 48px;
+    }
+  }
+
+  p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.7;
+    color: $comic-muted;
+  }
 }
 
-.contact-email-box {
-    background-color: #737373;
-    padding-left: 20px;
-}
+.contact-card {
+  --panel-tilt: 1deg;
+  flex: 1 1 320px;
+  height: auto;
+  gap: 22px;
+  box-shadow: 8px 8px 0 $comic-sky;
 
-.contact-main-section {
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
-}
+  div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
 
-.contact-business-hours {
-    margin-top: 25px;
-    margin-bottom: 30px;
-}
+  .panel-label {
+    color: #007399;
+  }
 
-.contact-feedback-row {
-    margin-bottom: 35px;
+  a {
+    font-size: 20px;
+    font-weight: 700;
+    color: $comic-navy;
+    overflow-wrap: anywhere;
+
+    &:hover,
+    &:focus-visible {
+      color: #007399;
+    }
+  }
 }

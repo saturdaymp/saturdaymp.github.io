@@ -34,3 +34,4 @@ exclude:
   - AGENTS.md
   - SECURITY.md
   - CONTRIBUTING.md
+  - DO_BY_HAND.md
