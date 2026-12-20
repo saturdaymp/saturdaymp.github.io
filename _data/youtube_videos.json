@@ -1,12 +1,48 @@
 [
   {
+    "id": "T4iAYLWbNvI",
+    "title": "Advent of Code 2026 Day 2 - Part 1 (Clip)",
+    "description": "We solve Day 2 of the Advent of Code using modulo.  No major issues, just some fumbling with Python and remembering how modulo works.\n\nClip from: https://youtube.com/live/UBzpyR1UrCY",
+    "publishedAt": "2026-12-19T11:00:25Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/T4iAYLWbNvI.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/T4iAYLWbNvI/mqdefault.jpg",
+    "viewCount": 2
+  },
+  {
+    "id": "VbZBL6gcStU",
+    "title": "Advent of Code 2026 Day 1 - Part 1 & 2 (Clip)",
+    "description": "Omar goes over his solution for Day 1 part 1 & 2 of the Advent of Code 2026.  I, Chris, am typing this after the Weekly Dev Chat Advent of Code/Cyber event and were humbled when we saw a solution that uses less than 10 lines.\n\nClip from: https://youtube.com/live/UBzpyR1UrCY",
+    "publishedAt": "2026-12-18T16:04:28Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/VbZBL6gcStU.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/VbZBL6gcStU/mqdefault.jpg",
+    "viewCount": 3
+  },
+  {
+    "id": "a-43KN98C2o",
+    "title": "What \"coding by hand\" means in 2026",
+    "description": "What \"by hand\" means in this new world of agentic programming.\n\nClip from: https://youtube.com/live/UBzpyR1UrCY",
+    "publishedAt": "2026-12-16T16:15:26Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/a-43KN98C2o.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/a-43KN98C2o/mqdefault.jpg",
+    "viewCount": 1146
+  },
+  {
+    "id": "UBzpyR1UrCY",
+    "title": "Advent of Code 2026 (SaturdayMP Show 128)",
+    "description": "Omar and Chris tackle Advent of Code 2026 problems for an hour or two.  Join us to suggest what problems we should work on, offer suggestions, and ask questions.\n\n0:00:00 Intro & meetup announcements\n0:03:39 Day 1 Part 1: Reading the puzzle\n0:07:33 Day 1: Omar's Python solution walkthrough\n0:20:49 Day 1: Running the code & troubleshooting\n0:27:30 Day 1 Part 1 & Part 2 solved\n0:29:24 Day 2 Part 1: Reading the puzzle\n0:34:42 Day 2 Part 1: Coding the modulus solution\n1:00:30 Day 2 Part 1: Debugging & testing\n1:08:50 Day 2 Part 1 solved & Part 2 intro\n1:16:45 Day 2 Part 2: Planning the sorting & counting approach\n1:36:00 Day 2 Part 2: Coding & debugging\n2:52:24 Day 2 Part 2 solved & wrap-up\n\nAs you can see, we solved both parts of Day 1 and 2.  We had Python help from an audience member as neither myself, Chris, or Omar are familiar with Python.  That said, everyone missed that range in Python does NOT include the last element.\n\nAdvent of Code:\nhttps://adventofcode.com/\n\nWeekly Dev Chat:\nhttps://weeklydevchat.com\n\nOmar:\nhttps://www.ashour.ca/\n\nSaturdayMP:\nhttps://saturdaymp.com/\n\nHave a question you want answered in a future video? A challenging or\ninteresting problem you want to see solved? Constructive feedback? Then\ncomment, DM, or send an email to ask@saturdaymp.com.\n\nFound this video useful? Then help others find it by liking, subscribing, sharing, and/or sponsoring:\n\nhttps://github.com/sponsors/saturdaymp\n\nThanks for watching!\n\nRecorded: 2026-12-14",
+    "publishedAt": "2026-12-15T07:33:22Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/UBzpyR1UrCY.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/UBzpyR1UrCY/mqdefault.jpg",
+    "viewCount": 38
+  },
+  {
     "id": "EURwNzjyGSM",
-    "title": "Advent of Cyber Day 7 - Home (Page) Alone (Clip)",
+    "title": "Advent of Cyber 2026 Day 7 - Home (Page) Alone (Clip)",
     "description": "We dig into how a phishing page captures vital information.  Also dig into what code behind for a website looks like and what information is sent from the server to your browser and vice versa.\n\nClip from: https://youtube.com/live/rRMgEucw6vc",
     "publishedAt": "2026-12-12T11:00:22Z",
     "thumbnail": "/assets/images/youtube-thumbnails/EURwNzjyGSM.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/EURwNzjyGSM/mqdefault.jpg",
-    "viewCount": 11
+    "viewCount": 18
   },
   {
     "id": "g_e2gDNx-HU",
@@ -15,16 +51,16 @@
     "publishedAt": "2026-12-11T16:00:06Z",
     "thumbnail": "/assets/images/youtube-thumbnails/g_e2gDNx-HU.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/g_e2gDNx-HU/mqdefault.jpg",
-    "viewCount": 53
+    "viewCount": 61
   },
   {
     "id": "bSaXnO5iEaA",
-    "title": "Advent of Cyber Day 5 - Open House (Clip)",
+    "title": "Advent of Cyber 2026 Day 5 - Open House (Clip)",
     "description": "We investigate how the attacker got all the information they needed for the phishing email using open-source intelligence (OSINT).  Also a reminder to always check the robots.txt file when doing a CTF challenge.\n\nClip from: https://youtube.com/live/rRMgEucw6vc",
     "publishedAt": "2026-12-11T11:00:26Z",
     "thumbnail": "/assets/images/youtube-thumbnails/bSaXnO5iEaA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/bSaXnO5iEaA/mqdefault.jpg",
-    "viewCount": 0
+    "viewCount": 4
   },
   {
     "id": "-5dS7eZwCp4",
@@ -33,7 +69,7 @@
     "publishedAt": "2026-12-10T10:00:14Z",
     "thumbnail": "/assets/images/youtube-thumbnails/-5dS7eZwCp4.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/-5dS7eZwCp4/mqdefault.jpg",
-    "viewCount": 0
+    "viewCount": 2
   },
   {
     "id": "xUOAZoi9YiE",
@@ -51,7 +87,7 @@
     "publishedAt": "2026-12-09T06:00:33Z",
     "thumbnail": "/assets/images/youtube-thumbnails/luvkYyjM1Rg.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/luvkYyjM1Rg/mqdefault.jpg",
-    "viewCount": 0
+    "viewCount": 1
   },
   {
     "id": "43-LDLFZK2Y",
@@ -69,7 +105,7 @@
     "publishedAt": "2026-12-08T06:26:18Z",
     "thumbnail": "/assets/images/youtube-thumbnails/rRMgEucw6vc.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/rRMgEucw6vc/mqdefault.jpg",
-    "viewCount": 12
+    "viewCount": 13
   },
   {
     "id": "Ty1k_e6Ko7Y",
@@ -78,7 +114,7 @@
     "publishedAt": "2026-12-06T06:00:02Z",
     "thumbnail": "/assets/images/youtube-thumbnails/Ty1k_e6Ko7Y.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/Ty1k_e6Ko7Y/mqdefault.jpg",
-    "viewCount": 253
+    "viewCount": 255
   },
   {
     "id": "VJ07NkGqj1k",
@@ -87,7 +123,7 @@
     "publishedAt": "2026-12-05T06:00:05Z",
     "thumbnail": "/assets/images/youtube-thumbnails/VJ07NkGqj1k.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/VJ07NkGqj1k/mqdefault.jpg",
-    "viewCount": 189
+    "viewCount": 190
   },
   {
     "id": "SkrLNWSpi9w",
@@ -96,7 +132,7 @@
     "publishedAt": "2026-12-04T12:00:26Z",
     "thumbnail": "/assets/images/youtube-thumbnails/SkrLNWSpi9w.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/SkrLNWSpi9w/mqdefault.jpg",
-    "viewCount": 5
+    "viewCount": 6
   },
   {
     "id": "xVPpBCWFDPk",
@@ -114,7 +150,7 @@
     "publishedAt": "2026-12-02T11:00:01Z",
     "thumbnail": "/assets/images/youtube-thumbnails/Qj-5F5lroeA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/Qj-5F5lroeA/mqdefault.jpg",
-    "viewCount": 690
+    "viewCount": 691
   },
   {
     "id": "rjGA7UcSdBU",
@@ -123,7 +159,7 @@
     "publishedAt": "2026-12-01T05:37:37Z",
     "thumbnail": "/assets/images/youtube-thumbnails/rjGA7UcSdBU.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/rjGA7UcSdBU/mqdefault.jpg",
-    "viewCount": 75
+    "viewCount": 79
   },
   {
     "id": "wcojBSWhUqE",
@@ -141,7 +177,7 @@
     "publishedAt": "2026-11-24T05:30:21Z",
     "thumbnail": "/assets/images/youtube-thumbnails/YuR5LMcEpp4.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/YuR5LMcEpp4/mqdefault.jpg",
-    "viewCount": 27
+    "viewCount": 28
   },
   {
     "id": "0XWP23aGqy0",
@@ -177,7 +213,7 @@
     "publishedAt": "2026-11-17T05:37:25Z",
     "thumbnail": "/assets/images/youtube-thumbnails/CPsmLh57HmY.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/CPsmLh57HmY/mqdefault.jpg",
-    "viewCount": 61
+    "viewCount": 62
   },
   {
     "id": "0ivuwUEkt74",
@@ -195,7 +231,7 @@
     "publishedAt": "2026-11-11T06:00:29Z",
     "thumbnail": "/assets/images/youtube-thumbnails/wqirGHB86iI.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/wqirGHB86iI/mqdefault.jpg",
-    "viewCount": 30
+    "viewCount": 34
   },
   {
     "id": "tJJBx_PxfoY",
@@ -213,7 +249,7 @@
     "publishedAt": "2026-11-04T14:33:38Z",
     "thumbnail": "/assets/images/youtube-thumbnails/buExHCpWui0.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/buExHCpWui0/mqdefault.jpg",
-    "viewCount": 25
+    "viewCount": 26
   },
   {
     "id": "OqCkPi_CrH0",
@@ -222,7 +258,7 @@
     "publishedAt": "2026-11-03T17:40:28Z",
     "thumbnail": "/assets/images/youtube-thumbnails/OqCkPi_CrH0.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/OqCkPi_CrH0/mqdefault.jpg",
-    "viewCount": 40
+    "viewCount": 41
   },
   {
     "id": "VkX6Iu3-dU4",
@@ -276,7 +312,7 @@
     "publishedAt": "2026-10-16T15:05:25Z",
     "thumbnail": "/assets/images/youtube-thumbnails/Rd_yUK-cNbA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/Rd_yUK-cNbA/mqdefault.jpg",
-    "viewCount": 23
+    "viewCount": 26
   },
   {
     "id": "xcT5XCv1lHg",
@@ -330,7 +366,7 @@
     "publishedAt": "2026-09-22T19:49:39Z",
     "thumbnail": "/assets/images/youtube-thumbnails/ugZZdu_c-xA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/ugZZdu_c-xA/mqdefault.jpg",
-    "viewCount": 98
+    "viewCount": 99
   },
   {
     "id": "XbvTdbkuLO0",
@@ -456,7 +492,7 @@
     "publishedAt": "2026-06-23T06:45:54Z",
     "thumbnail": "/assets/images/youtube-thumbnails/ZbICRF3bQbA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/ZbICRF3bQbA/mqdefault.jpg",
-    "viewCount": 55
+    "viewCount": 56
   },
   {
     "id": "tC3X3xE3n0g",
@@ -501,7 +537,7 @@
     "publishedAt": "2026-05-20T05:46:27Z",
     "thumbnail": "/assets/images/youtube-thumbnails/LwfpJnPJP3w.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/LwfpJnPJP3w/mqdefault.jpg",
-    "viewCount": 8
+    "viewCount": 9
   },
   {
     "id": "Uv3LOT9b_sg",
@@ -798,7 +834,7 @@
     "publishedAt": "2025-02-19T07:00:01Z",
     "thumbnail": "/assets/images/youtube-thumbnails/3dNMOff-Gp0.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/3dNMOff-Gp0/mqdefault.jpg",
-    "viewCount": 202
+    "viewCount": 203
   },
   {
     "id": "CzHv3uY2KiU",
@@ -897,7 +933,7 @@
     "publishedAt": "2024-11-08T19:12:08Z",
     "thumbnail": "/assets/images/youtube-thumbnails/WpWtssK0mKw.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/WpWtssK0mKw/mqdefault.jpg",
-    "viewCount": 443
+    "viewCount": 444
   },
   {
     "id": "DtALrnKT1r4",
@@ -1041,7 +1077,7 @@
     "publishedAt": "2024-04-03T06:00:24Z",
     "thumbnail": "/assets/images/youtube-thumbnails/YoKRqW4Rr-w.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/YoKRqW4Rr-w/mqdefault.jpg",
-    "viewCount": 12
+    "viewCount": 13
   },
   {
     "id": "8PHoCFqJMtM",
@@ -1239,7 +1275,7 @@
     "publishedAt": "2023-11-01T21:27:23Z",
     "thumbnail": "/assets/images/youtube-thumbnails/mSG0Fj-qwyY.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/mSG0Fj-qwyY/mqdefault.jpg",
-    "viewCount": 220
+    "viewCount": 221
   },
   {
     "id": "U8YmtsiNjyA",
@@ -1266,7 +1302,7 @@
     "publishedAt": "2023-10-11T02:09:30Z",
     "thumbnail": "/assets/images/youtube-thumbnails/gR4w9trH9pA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/gR4w9trH9pA/mqdefault.jpg",
-    "viewCount": 392
+    "viewCount": 398
   },
   {
     "id": "3EPNI5ge90g",
@@ -1455,6 +1491,6 @@
     "publishedAt": "2017-09-18T16:40:13Z",
     "thumbnail": "/assets/images/youtube-thumbnails/XF_zx_lF2AA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/XF_zx_lF2AA/mqdefault.jpg",
-    "viewCount": 122
+    "viewCount": 123
   }
 ]
