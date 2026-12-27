@@ -1,12 +1,21 @@
 [
   {
+    "id": "IP25BsGhcPU",
+    "title": "Advent of Code 2026 Day 2 - Part 2 (Clip-ish)",
+    "description": "We really struggle to solve Day 2 Part 2 of Advent of Code 2026 in this clip.  Is this really a clip at 1.75 hours?  I say yes as it comes from a 3 hour live stream.  If you enjoy watching people get stuck or make a mistake and not realize it for a long time, this is the video for you.  If you just want the solution, or the highlights, the chapters are below.\n\nClip from: https://youtube.com/live/UBzpyR1UrCY\n\nP.S. - Range in Python does NOT include the last element.  It's like writing less then instead of less than or equal too.\n\n00:00 Intro & deciding to tackle Part 2\n00:38 Reading the Part 2 problem\n05:50 Organizing folders & setting up Part 2\n08:00 Brainstorming sorting vs. counting\n16:20 Writing the math & counting logic\n32:50 First test run & debugging off-by-one\n40:40 Handling missing colors in the input\n54:40 Fixing Python syntax & loop bugs\n1:04:18 Debugging with print statements\n1:12:00 Splitting into two loops for steps & color changes\n1:38:20 Passing the sample test inputs\n1:43:20 Running the real input & solving Part 2",
+    "publishedAt": "2026-12-20T06:00:19Z",
+    "thumbnail": "/assets/images/youtube-thumbnails/IP25BsGhcPU.jpg",
+    "thumbnailMedium": "https://i.ytimg.com/vi/IP25BsGhcPU/mqdefault.jpg",
+    "viewCount": 2
+  },
+  {
     "id": "T4iAYLWbNvI",
     "title": "Advent of Code 2026 Day 2 - Part 1 (Clip)",
     "description": "We solve Day 2 of the Advent of Code using modulo.  No major issues, just some fumbling with Python and remembering how modulo works.\n\nClip from: https://youtube.com/live/UBzpyR1UrCY",
     "publishedAt": "2026-12-19T11:00:25Z",
     "thumbnail": "/assets/images/youtube-thumbnails/T4iAYLWbNvI.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/T4iAYLWbNvI/mqdefault.jpg",
-    "viewCount": 2
+    "viewCount": 5
   },
   {
     "id": "VbZBL6gcStU",
@@ -15,7 +24,7 @@
     "publishedAt": "2026-12-18T16:04:28Z",
     "thumbnail": "/assets/images/youtube-thumbnails/VbZBL6gcStU.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/VbZBL6gcStU/mqdefault.jpg",
-    "viewCount": 3
+    "viewCount": 5
   },
   {
     "id": "a-43KN98C2o",
@@ -24,7 +33,7 @@
     "publishedAt": "2026-12-16T16:15:26Z",
     "thumbnail": "/assets/images/youtube-thumbnails/a-43KN98C2o.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/a-43KN98C2o/mqdefault.jpg",
-    "viewCount": 1146
+    "viewCount": 1150
   },
   {
     "id": "UBzpyR1UrCY",
@@ -33,7 +42,7 @@
     "publishedAt": "2026-12-15T07:33:22Z",
     "thumbnail": "/assets/images/youtube-thumbnails/UBzpyR1UrCY.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/UBzpyR1UrCY/mqdefault.jpg",
-    "viewCount": 38
+    "viewCount": 43
   },
   {
     "id": "EURwNzjyGSM",
@@ -60,7 +69,7 @@
     "publishedAt": "2026-12-11T11:00:26Z",
     "thumbnail": "/assets/images/youtube-thumbnails/bSaXnO5iEaA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/bSaXnO5iEaA/mqdefault.jpg",
-    "viewCount": 4
+    "viewCount": 8
   },
   {
     "id": "-5dS7eZwCp4",
@@ -105,7 +114,7 @@
     "publishedAt": "2026-12-08T06:26:18Z",
     "thumbnail": "/assets/images/youtube-thumbnails/rRMgEucw6vc.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/rRMgEucw6vc/mqdefault.jpg",
-    "viewCount": 13
+    "viewCount": 14
   },
   {
     "id": "Ty1k_e6Ko7Y",
@@ -150,7 +159,7 @@
     "publishedAt": "2026-12-02T11:00:01Z",
     "thumbnail": "/assets/images/youtube-thumbnails/Qj-5F5lroeA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/Qj-5F5lroeA/mqdefault.jpg",
-    "viewCount": 691
+    "viewCount": 692
   },
   {
     "id": "rjGA7UcSdBU",
@@ -159,7 +168,7 @@
     "publishedAt": "2026-12-01T05:37:37Z",
     "thumbnail": "/assets/images/youtube-thumbnails/rjGA7UcSdBU.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/rjGA7UcSdBU/mqdefault.jpg",
-    "viewCount": 79
+    "viewCount": 82
   },
   {
     "id": "wcojBSWhUqE",
@@ -258,7 +267,7 @@
     "publishedAt": "2026-11-03T17:40:28Z",
     "thumbnail": "/assets/images/youtube-thumbnails/OqCkPi_CrH0.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/OqCkPi_CrH0/mqdefault.jpg",
-    "viewCount": 41
+    "viewCount": 42
   },
   {
     "id": "VkX6Iu3-dU4",
@@ -276,7 +285,7 @@
     "publishedAt": "2026-10-27T05:29:53Z",
     "thumbnail": "/assets/images/youtube-thumbnails/cpykvaeD7Kg.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/cpykvaeD7Kg/mqdefault.jpg",
-    "viewCount": 13
+    "viewCount": 14
   },
   {
     "id": "xGXalNYKN5I",
@@ -303,7 +312,7 @@
     "publishedAt": "2026-10-18T13:14:50Z",
     "thumbnail": "/assets/images/youtube-thumbnails/5I4wwwEKBGI.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/5I4wwwEKBGI/mqdefault.jpg",
-    "viewCount": 17
+    "viewCount": 20
   },
   {
     "id": "Rd_yUK-cNbA",
@@ -312,7 +321,7 @@
     "publishedAt": "2026-10-16T15:05:25Z",
     "thumbnail": "/assets/images/youtube-thumbnails/Rd_yUK-cNbA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/Rd_yUK-cNbA/mqdefault.jpg",
-    "viewCount": 26
+    "viewCount": 27
   },
   {
     "id": "xcT5XCv1lHg",
@@ -321,7 +330,7 @@
     "publishedAt": "2026-10-15T22:43:23Z",
     "thumbnail": "/assets/images/youtube-thumbnails/xcT5XCv1lHg.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/xcT5XCv1lHg/mqdefault.jpg",
-    "viewCount": 21
+    "viewCount": 23
   },
   {
     "id": "TWTHtvjEu4g",
@@ -348,7 +357,7 @@
     "publishedAt": "2026-09-29T17:00:37Z",
     "thumbnail": "/assets/images/youtube-thumbnails/ii00LjqexIo.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/ii00LjqexIo/mqdefault.jpg",
-    "viewCount": 232
+    "viewCount": 233
   },
   {
     "id": "P29ZSjH0oYY",
@@ -357,7 +366,7 @@
     "publishedAt": "2026-09-29T06:28:09Z",
     "thumbnail": "/assets/images/youtube-thumbnails/P29ZSjH0oYY.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/P29ZSjH0oYY/mqdefault.jpg",
-    "viewCount": 6
+    "viewCount": 8
   },
   {
     "id": "ugZZdu_c-xA",
@@ -366,7 +375,7 @@
     "publishedAt": "2026-09-22T19:49:39Z",
     "thumbnail": "/assets/images/youtube-thumbnails/ugZZdu_c-xA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/ugZZdu_c-xA/mqdefault.jpg",
-    "viewCount": 99
+    "viewCount": 100
   },
   {
     "id": "XbvTdbkuLO0",
@@ -375,7 +384,7 @@
     "publishedAt": "2026-09-22T07:44:32Z",
     "thumbnail": "/assets/images/youtube-thumbnails/XbvTdbkuLO0.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/XbvTdbkuLO0/mqdefault.jpg",
-    "viewCount": 19
+    "viewCount": 20
   },
   {
     "id": "2JvM-crHCBU",
@@ -393,7 +402,7 @@
     "publishedAt": "2026-09-15T05:15:05Z",
     "thumbnail": "/assets/images/youtube-thumbnails/wD96lbejqus.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/wD96lbejqus/mqdefault.jpg",
-    "viewCount": 11
+    "viewCount": 12
   },
   {
     "id": "RQLfMtH_oFw",
@@ -402,7 +411,7 @@
     "publishedAt": "2026-09-09T14:45:19Z",
     "thumbnail": "/assets/images/youtube-thumbnails/RQLfMtH_oFw.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/RQLfMtH_oFw/mqdefault.jpg",
-    "viewCount": 9
+    "viewCount": 10
   },
   {
     "id": "Vv3qc2RYmcM",
@@ -681,7 +690,7 @@
     "publishedAt": "2026-02-04T07:00:39Z",
     "thumbnail": "/assets/images/youtube-thumbnails/jvj9GxPCYSo.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/jvj9GxPCYSo/mqdefault.jpg",
-    "viewCount": 19
+    "viewCount": 20
   },
   {
     "id": "1QtsLWfrNQQ",
@@ -717,7 +726,7 @@
     "publishedAt": "2026-01-07T07:00:42Z",
     "thumbnail": "/assets/images/youtube-thumbnails/lMT_l2QjNFc.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/lMT_l2QjNFc/mqdefault.jpg",
-    "viewCount": 19
+    "viewCount": 20
   },
   {
     "id": "1qmdQy2FgA4",
@@ -753,7 +762,7 @@
     "publishedAt": "2025-11-26T17:12:49Z",
     "thumbnail": "/assets/images/youtube-thumbnails/M6CMolFPnGs.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/M6CMolFPnGs/mqdefault.jpg",
-    "viewCount": 3
+    "viewCount": 4
   },
   {
     "id": "wX9jUd_KVBE",
@@ -1302,7 +1311,7 @@
     "publishedAt": "2023-10-11T02:09:30Z",
     "thumbnail": "/assets/images/youtube-thumbnails/gR4w9trH9pA.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/gR4w9trH9pA/mqdefault.jpg",
-    "viewCount": 398
+    "viewCount": 399
   },
   {
     "id": "3EPNI5ge90g",
@@ -1446,7 +1455,7 @@
     "publishedAt": "2021-07-31T21:07:11Z",
     "thumbnail": "/assets/images/youtube-thumbnails/uM18HiFRwbY.jpg",
     "thumbnailMedium": "https://i.ytimg.com/vi/uM18HiFRwbY/mqdefault.jpg",
-    "viewCount": 37
+    "viewCount": 38
   },
   {
     "id": "xaC8qmDScds",
